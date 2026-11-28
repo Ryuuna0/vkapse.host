@@ -76,9 +76,9 @@
   }
 
   function renderStats() {
-    heartsEl.textContent = "❤️ " + hearts;
-    xpEl.textContent = "⭐ " + stats.xp + " XP";
-    streakEl.textContent = "🔥 " + stats.streak + (stats.streak === 1 ? " den" : stats.streak >= 2 && stats.streak <= 4 ? " dny" : " dní");
+    heartsEl.innerHTML = icon("heart") + " " + hearts;
+    xpEl.innerHTML = icon("star") + " " + stats.xp + " XP";
+    streakEl.innerHTML = icon("flame") + " " + stats.streak + (stats.streak === 1 ? " den" : stats.streak >= 2 && stats.streak <= 4 ? " dny" : " dní");
     var pct = totalUnique ? (done / totalUnique) * 100 : 0;
     progressEl.style.width = pct + "%";
   }
@@ -173,7 +173,7 @@
     var pct = Math.round((answeredFirstTry / totalUnique) * 100);
     var html =
       '<div class="result">' +
-      "<h2>Lekce dokončena! 🎉</h2>" +
+      "<h2>Lekce dokončena!</h2>" +
       '<p class="big">' + pct + " %</p>" +
       "<p>Napoprvé správně " + answeredFirstTry + " z " + totalUnique + " otázek.</p>";
     if (mistakes.length) {
@@ -191,7 +191,7 @@
   function showGameOver() {
     renderStats();
     card.innerHTML =
-      '<div class="result"><h2>Došla ti srdíčka 💔</h2>' +
+      '<div class="result"><h2>Došla ti srdíčka</h2>' +
       "<p style='margin:12px 0 20px'>V plné verzi se srdíčka postupně doplňují. Tady můžeš začít hned znovu.</p>" +
       '<button class="btn btn-primary" id="againBtn">Začít znovu</button></div>';
     document.getElementById("againBtn").addEventListener("click", startLesson);

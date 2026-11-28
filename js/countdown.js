@@ -35,7 +35,7 @@
 
     if (diff <= 0) {
       els.days.textContent = els.hours.textContent = els.minutes.textContent = els.seconds.textContent = "00";
-      tip.textContent = "Přijímačky už jsou tady. Držíme palce! 🍀";
+      tip.textContent = "Přijímačky už jsou tady. Držíme palce!";
       return;
     }
 

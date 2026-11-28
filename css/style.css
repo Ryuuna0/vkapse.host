@@ -1,19 +1,23 @@
 /* ===== Přijímačky v kapse – styly (čisté CSS, bez frameworku) ===== */
 :root {
-  --primary: #0e9f8a;
-  --primary-dark: #0a7a6a;
-  --primary-light: #d7f5ef;
-  --accent: #ff8a3d;
-  --accent-light: #ffe9db;
-  --danger: #e5484d;
-  --danger-light: #fde4e4;
-  --text: #1d2a33;
-  --muted: #5b6b76;
-  --bg: #f7fbfa;
+  --primary: #2f6b5e;
+  --primary-dark: #224e44;
+  --primary-light: #e3eee9;
+  --accent: #a47864;
+  --accent-light: #fbe6da;
+  --peach: #ffbe98;
+  --peri: #6667ab;
+  --peri-dark: #4e4f8c;
+  --peri-light: #e9e9f4;
+  --danger: #b8473c;
+  --danger-light: #f6e1dc;
+  --text: #1f2a30;
+  --muted: #5f6a6c;
+  --bg: #faf7f2;
   --surface: #ffffff;
-  --border: #dbe7e4;
+  --border: #e7e0d5;
   --radius: 16px;
-  --shadow: 0 6px 24px rgba(16, 60, 52, 0.08);
+  --shadow: 0 6px 24px rgba(31, 42, 48, 0.08);
   --max: 1100px;
 }
 
@@ -87,7 +91,7 @@ a { color: var(--primary-dark); }
 .hero { padding: 70px 0 60px; background: linear-gradient(160deg, var(--primary-light) 0%, var(--bg) 70%); }
 .hero-grid { display: grid; grid-template-columns: 1.2fr 1fr; gap: 40px; align-items: center; }
 .eyebrow {
-  display: inline-block; background: var(--accent-light); color: #b4511a;
+  display: inline-block; background: var(--accent-light); color: #7a5240;
   padding: 4px 12px; border-radius: 999px; font-weight: 700; font-size: 0.85rem; margin-bottom: 16px;
 }
 .hero h1 { font-size: clamp(2rem, 5vw, 3.2rem); line-height: 1.15; margin-bottom: 18px; }
@@ -98,7 +102,7 @@ a { color: var(--primary-dark); }
 /* Telefon v hero */
 .phone {
   width: 270px; margin: 0 auto; background: #1d2a33; border-radius: 38px; padding: 14px;
-  box-shadow: 0 20px 50px rgba(16, 60, 52, 0.25);
+  box-shadow: 0 20px 50px rgba(31, 42, 48, 0.25);
 }
 .phone-screen { background: #fff; border-radius: 28px; padding: 20px 16px; min-height: 440px; }
 .phone-top { display: flex; justify-content: space-between; font-weight: 700; margin-bottom: 14px; }
@@ -155,7 +159,7 @@ section { padding: 70px 0; }
 .countdown-box p { color: #b9c7cf; }
 .countdown { display: flex; justify-content: center; gap: 14px; margin: 26px 0; flex-wrap: wrap; }
 .cd-unit { background: rgba(255, 255, 255, 0.08); border-radius: 16px; padding: 16px 10px; min-width: 96px; }
-.cd-unit strong { display: block; font-size: 2.4rem; line-height: 1; color: var(--accent); font-variant-numeric: tabular-nums; }
+.cd-unit strong { display: block; font-size: 2.4rem; line-height: 1; color: var(--peach); font-variant-numeric: tabular-nums; }
 .cd-unit span { font-size: 0.85rem; color: #b9c7cf; }
 .cd-settings { display: flex; justify-content: center; align-items: center; gap: 10px; flex-wrap: wrap; }
 .cd-settings label { font-weight: 600; }
@@ -225,11 +229,11 @@ section { padding: 70px 0; }
 .switch input:checked + .slider { background: var(--primary); }
 .switch input:checked + .slider::before { transform: translateX(26px); }
 .switch input:focus-visible + .slider { outline: 3px solid var(--accent); }
-.save-badge { background: var(--accent-light); color: #b4511a; border-radius: 999px; padding: 2px 10px; font-size: 0.8rem; }
+.save-badge { background: var(--accent-light); color: #7a5240; border-radius: 999px; padding: 2px 10px; font-size: 0.8rem; }
 
 .pricing { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; align-items: stretch; }
 .plan { background: var(--surface); border: 2px solid var(--border); border-radius: 22px; padding: 30px 26px; display: flex; flex-direction: column; }
-.plan.featured { border-color: var(--primary); box-shadow: 0 12px 34px rgba(14, 159, 138, 0.18); position: relative; }
+.plan.featured { border-color: var(--primary); box-shadow: 0 12px 34px rgba(47, 107, 94, 0.18); position: relative; }
 .plan.featured::before {
   content: "Nejoblíbenější"; position: absolute; top: -14px; left: 50%; transform: translateX(-50%);
   background: var(--primary); color: #fff; font-size: 0.8rem; font-weight: 800; padding: 4px 14px; border-radius: 999px;
@@ -326,7 +330,7 @@ section { padding: 70px 0; }
 
 /* ===== Rozcestník „V kapse“ a stránka Medicína v kapse ===== */
 .dev-bar {
-  background: var(--accent-light); color: #8a3d10; text-align: center;
+  background: var(--accent-light); color: #7a5240; text-align: center;
   font-weight: 600; font-size: 0.92rem; padding: 8px 16px;
 }
 .nav-links a.back-hub { color: var(--muted); }
@@ -344,8 +348,8 @@ section { padding: 70px 0; }
   padding: 34px 28px 28px; text-decoration: none; color: var(--text);
   box-shadow: var(--shadow); transition: transform 0.2s, border-color 0.2s, box-shadow 0.2s;
 }
-.service:hover, .service:focus-visible { transform: translateY(-4px); border-color: var(--svc); box-shadow: 0 16px 40px rgba(16, 60, 52, 0.14); outline: none; }
-.service.med { --svc: #7c5cd6; --svc-light: #ece6fb; --svc-dark: #5a3fb0; }
+.service:hover, .service:focus-visible { transform: translateY(-4px); border-color: var(--svc); box-shadow: 0 16px 40px rgba(31, 42, 48, 0.14); outline: none; }
+.service.med { --svc: var(--peri); --svc-light: var(--peri-light); --svc-dark: var(--peri-dark); }
 .service-icon { width: 64px; height: 64px; border-radius: 18px; background: var(--svc-light); display: grid; place-items: center; font-size: 2rem; margin-bottom: 18px; }
 .service h2 { font-size: 1.6rem; margin-bottom: 4px; }
 .service h2 span { color: var(--svc); }
@@ -356,11 +360,11 @@ section { padding: 70px 0; }
 .service li::before { content: "✓"; position: absolute; left: 0; color: var(--svc); font-weight: 800; }
 .service .go { font-weight: 800; color: var(--svc-dark); }
 .badge-dev {
-  position: absolute; top: 18px; right: 18px; background: var(--accent-light); color: #8a3d10;
+  position: absolute; top: 18px; right: 18px; background: var(--accent-light); color: #7a5240;
   font-size: 0.8rem; font-weight: 800; padding: 4px 12px; border-radius: 999px;
 }
 
-.med-theme { --primary: #7c5cd6; --primary-dark: #5a3fb0; --primary-light: #ece6fb; }
+.med-theme { --primary: var(--peri); --primary-dark: var(--peri-dark); --primary-light: var(--peri-light); }
 .roadmap { list-style: none; max-width: 640px; margin: 0 auto; border-left: 3px solid var(--primary-light); padding-left: 26px; }
 .roadmap li { position: relative; margin-bottom: 26px; }
 .roadmap li::before {
@@ -379,12 +383,12 @@ section { padding: 70px 0; }
 /* ===== Odměny: body na slevu do Medicíny v kapse ===== */
 .rewards {
   max-width: 920px; margin: 34px auto 0; background: var(--surface);
-  border: 2px dashed #7c5cd6; border-radius: 24px; padding: 30px 28px;
+  border: 2px dashed var(--peri); border-radius: 24px; padding: 30px 28px;
 }
 .rewards h2 { font-size: clamp(1.4rem, 3vw, 1.8rem); margin-bottom: 6px; text-align: center; }
 .rewards > p { color: var(--muted); text-align: center; max-width: 36em; margin: 0 auto 22px; }
 .reward-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
-.reward { display: flex; gap: 14px; align-items: flex-start; background: #f5f2fd; border-radius: 16px; padding: 18px; }
+.reward { display: flex; gap: 14px; align-items: flex-start; background: #f3f3f9; border-radius: 16px; padding: 18px; }
 .reward-icon { flex: none; width: 46px; height: 46px; border-radius: 14px; background: #fff; display: grid; place-items: center; font-size: 1.5rem; }
 .reward h3 { font-size: 1.05rem; margin-bottom: 4px; }
 .reward p { color: var(--muted); font-size: 0.95rem; }
@@ -393,3 +397,17 @@ section { padding: 70px 0; }
   .reward-grid { grid-template-columns: 1fr; }
   .rewards { padding: 24px 18px; }
 }
+
+/* ===== Jednoduché čárové ikony (vkládá je js/main.js) ===== */
+.ico { display: inline-flex; vertical-align: -0.15em; }
+.ico svg { width: 1em; height: 1em; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.card .icon, .service-icon, .reward-icon { color: var(--primary); }
+.card .icon .ico svg { width: 26px; height: 26px; stroke-width: 1.8; }
+.service-icon { color: var(--svc); }
+.service-icon .ico svg { width: 30px; height: 30px; stroke-width: 1.8; }
+.reward-icon { color: var(--peri); }
+.reward-icon .ico svg { width: 22px; height: 22px; }
+.pill.hearts .ico svg { fill: currentColor; }
+.pill .ico svg { stroke-width: 2.2; }
+.info-list strong .ico { color: var(--primary); margin-right: 4px; }
+.streak .ico svg { fill: currentColor; stroke-width: 1.5; }

@@ -95,7 +95,7 @@
 
     var firstName = fields.name.value.trim().split(/\s+/)[0];
     success.innerHTML =
-      "<strong>Díky, " + escapeHtml(firstName) + "! ✅</strong><br>" +
+      "<strong>Díky, " + escapeHtml(firstName) + "!</strong><br>" +
       "Zpráva prošla kontrolou. Odpověď pošleme na " + escapeHtml(fields.email.value.trim()) + ".<br>" +
       "<small>(Ukázkový web – zpráva se nikam neodesílá.)</small>";
     success.classList.add("show");
