@@ -375,3 +375,21 @@ section { padding: 70px 0; }
   .services { grid-template-columns: 1fr; }
   .hub-hero { padding: 56px 0 30px; }
 }
+
+/* ===== Odměny: body na slevu do Medicíny v kapse ===== */
+.rewards {
+  max-width: 920px; margin: 34px auto 0; background: var(--surface);
+  border: 2px dashed #7c5cd6; border-radius: 24px; padding: 30px 28px;
+}
+.rewards h2 { font-size: clamp(1.4rem, 3vw, 1.8rem); margin-bottom: 6px; text-align: center; }
+.rewards > p { color: var(--muted); text-align: center; max-width: 36em; margin: 0 auto 22px; }
+.reward-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+.reward { display: flex; gap: 14px; align-items: flex-start; background: #f5f2fd; border-radius: 16px; padding: 18px; }
+.reward-icon { flex: none; width: 46px; height: 46px; border-radius: 14px; background: #fff; display: grid; place-items: center; font-size: 1.5rem; }
+.reward h3 { font-size: 1.05rem; margin-bottom: 4px; }
+.reward p { color: var(--muted); font-size: 0.95rem; }
+.rewards .small { font-size: 0.88rem; color: var(--muted); text-align: center; margin-top: 16px; }
+@media (max-width: 720px) {
+  .reward-grid { grid-template-columns: 1fr; }
+  .rewards { padding: 24px 18px; }
+}
