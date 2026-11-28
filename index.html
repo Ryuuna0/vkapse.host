@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Přijímačky v kapse – mobilní aplikace pro přípravu na přijímací zkoušky na medicínu. Biologie, chemie a fyzika každý den po malých dávkách.">
+  <title>Přijímačky v kapse – příprava na medicínu</title>
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <nav class="container nav" aria-label="Hlavní navigace">
+      <a href="index.html" class="brand">
+        <img src="img/logo.svg" alt="" class="brand-logo">
+        Přijímačky <span>v kapse</span>
+      </a>
+      <button class="nav-toggle" aria-label="Otevřít menu" aria-expanded="false"><span></span></button>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Úvod</a></li>
+        <li><a href="ukazka.html">Vyzkoušej</a></li>
+        <li><a href="cenik.html">Ceník</a></li>
+        <li><a href="kontakt.html">Kontakt</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">Příprava na medicínu a zubní lékařství</span>
+          <h1>Duolingo pro <em>přijímačky na medicínu</em></h1>
+          <p class="lead">Modelové otázky z biologie, chemie a fyziky každý den po malých dávkách. Aplikace sama hlídá, co a kdy zopakovat, a ty přesně vidíš, kde máš mezery.</p>
+          <div class="hero-actions">
+            <a href="ukazka.html" class="btn btn-primary">Vyzkoušet otázky zdarma</a>
+            <a href="cenik.html" class="btn btn-outline">Zobrazit ceník</a>
+          </div>
+        </div>
+
+        <div class="phone" aria-hidden="true">
+          <div class="phone-screen">
+            <div class="phone-top"><span>Biologie</span><span class="streak">🔥 12</span></div>
+            <div class="progress"><div style="width:60%"></div></div>
+            <p class="phone-q">Které organely obsahují vlastní DNA?</p>
+            <div class="phone-opt">Ribozomy</div>
+            <div class="phone-opt good">Mitochondrie ✓</div>
+            <div class="phone-opt">Golgiho aparát</div>
+            <div class="phone-opt">Lyzozomy</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STATISTIKY -->
+    <section>
+      <div class="container stats">
+        <div class="stat"><strong>2 084</strong><span>otázek v prototypu</span></div>
+        <div class="stat"><strong>3</strong><span>předměty: bio, chemie, fyzika</span></div>
+        <div class="stat"><strong>10 min</strong><span>denně stačí na lekci</span></div>
+        <div class="stat"><strong>100 %</strong><span>vysvětlení od mediků</span></div>
+      </div>
+    </section>
+
+    <!-- FUNKCE -->
+    <section id="funkce">
+      <div class="container">
+        <div class="section-title">
+          <h2>Ostatní ti dají otázky. My tě donutíme se je naučit.</h2>
+          <p>Mechanika Anki se zážitkem Duolinga – v jedné aplikaci, pořád po ruce.</p>
+        </div>
+        <div class="cards">
+          <article class="card">
+            <div class="icon">🧠</div>
+            <h3>Spaced repetition</h3>
+            <p>Otázky, které ti nejdou, se vrací častěji. Ty, které umíš, aplikace odkládá. Učíš se jen to, co opravdu potřebuješ.</p>
+          </article>
+          <article class="card">
+            <div class="icon">🔥</div>
+            <h3>Streaky a denní cíle</h3>
+            <p>Gamifikace tě udrží u učení každý den. Žebříčky, série dní a denní cíle místo nárazového biflování před zkouškou.</p>
+          </article>
+          <article class="card">
+            <div class="icon">🎯</div>
+            <h3>Filtr podle fakult</h3>
+            <p>Vyber si fakultu a okruhy učiva. Statistiky ti ukážou slabá místa, na která se máš zaměřit.</p>
+          </article>
+          <article class="card">
+            <div class="icon">🩺</div>
+            <h3>Ověřeno mediky</h3>
+            <p>Každá otázka má vysvětlení od studentů medicíny, kteří přijímačkami sami prošli.</p>
+          </article>
+          <article class="card">
+            <div class="icon">🤝</div>
+            <h3>Komunita</h3>
+            <p>Přidávej vlastní otázky. Mediky je zkontrolují a databáze tak roste a zůstává kvalitní.</p>
+          </article>
+          <article class="card">
+            <div class="icon">👨‍👩‍👧</div>
+            <h3>Přehled pro rodiče</h3>
+            <p>Rodiče vidí streak a pokrok, takže vědí, že se dítě opravdu učí.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- JAK TO FUNGUJE -->
+    <section>
+      <div class="container">
+        <div class="section-title">
+          <h2>Jak to funguje</h2>
+        </div>
+        <div class="steps">
+          <div class="step">
+            <h3>Nastav si cíl</h3>
+            <p>Zvol fakultu, datum přijímaček a kolik minut denně chceš učení věnovat.</p>
+          </div>
+          <div class="step">
+            <h3>Odpovídej na otázky</h3>
+            <p>Krátké lekce po 10 otázkách. Po každé odpovědi hned vidíš vysvětlení.</p>
+          </div>
+          <div class="step">
+            <h3>Opakuj chytře</h3>
+            <p>Algoritmus naplánuje opakování přesně ve chvíli, kdy bys otázku zapomněl/a.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ODPOČET -->
+    <section id="odpocet">
+      <div class="container">
+        <div class="countdown-box">
+          <h2>Kolik času ti zbývá do přijímaček?</h2>
+          <p>Nastav si datum své zkoušky. Uložíme si ho v tvém prohlížeči.</p>
+
+          <div class="countdown" aria-live="polite">
+            <div class="cd-unit"><strong id="cdDays">0</strong><span>dní</span></div>
+            <div class="cd-unit"><strong id="cdHours">00</strong><span>hodin</span></div>
+            <div class="cd-unit"><strong id="cdMinutes">00</strong><span>minut</span></div>
+            <div class="cd-unit"><strong id="cdSeconds">00</strong><span>sekund</span></div>
+          </div>
+
+          <div class="cd-settings">
+            <label for="examDate">Datum přijímaček:</label>
+            <input type="date" id="examDate">
+          </div>
+          <p class="cd-tip" id="cdTip"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section>
+      <div class="container">
+        <div class="cta">
+          <h2>Zkus si to hned teď</h2>
+          <p>Ukázkový test s otázkami z biologie, chemie a fyziky. Bez registrace.</p>
+          <a href="ukazka.html" class="btn">Spustit ukázku</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <strong style="color:#fff">Přijímačky v kapse</strong>
+          <p>Aplikace pro přípravu na přijímačky na medicínu.</p>
+        </div>
+        <ul class="footer-links">
+          <li><a href="index.html">Úvod</a></li>
+          <li><a href="ukazka.html">Vyzkoušej</a></li>
+          <li><a href="cenik.html">Ceník</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+        </ul>
+      </div>
+      <p class="copyright">© <span id="year">2026</span> Přijímačky v kapse · školní projekt</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/countdown.js"></script>
+</body>
+</html>

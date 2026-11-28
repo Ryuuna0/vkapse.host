@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Vyzkoušej si ukázkové otázky z biologie, chemie a fyziky k přijímačkám na medicínu.">
+  <title>Vyzkoušej – Přijímačky v kapse</title>
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <nav class="container nav" aria-label="Hlavní navigace">
+      <a href="index.html" class="brand">
+        <img src="img/logo.svg" alt="" class="brand-logo">
+        Přijímačky <span>v kapse</span>
+      </a>
+      <button class="nav-toggle" aria-label="Otevřít menu" aria-expanded="false"><span></span></button>
+      <ul class="nav-links">
+        <li><a href="index.html">Úvod</a></li>
+        <li><a href="ukazka.html" class="active">Vyzkoušej</a></li>
+        <li><a href="cenik.html">Ceník</a></li>
+        <li><a href="kontakt.html">Kontakt</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <div class="page-head">
+      <div class="container">
+        <h1>Vyzkoušej si lekci</h1>
+        <p>12 ukázkových otázek. Špatné odpovědi se ti vrátí k zopakování, stejně jako v aplikaci. Odpovídat můžeš i klávesami 1–4.</p>
+      </div>
+    </div>
+
+    <section style="padding-top:30px">
+      <div class="container quiz-wrap">
+        <div class="subject-filter" role="group" aria-label="Výběr předmětu">
+          <button class="chip active" data-subject="all" aria-pressed="true">Vše</button>
+          <button class="chip" data-subject="bio" aria-pressed="false">🧬 Biologie</button>
+          <button class="chip" data-subject="chem" aria-pressed="false">⚗️ Chemie</button>
+          <button class="chip" data-subject="fyz" aria-pressed="false">⚛️ Fyzika</button>
+        </div>
+
+        <div class="quiz-bar">
+          <span class="pill hearts" id="hearts">❤️ 5</span>
+          <span class="pill fire" id="streak">🔥 0 dní</span>
+          <span class="pill" id="xp">⭐ 0 XP</span>
+        </div>
+        <div class="progress"><div id="progress" style="width:0"></div></div>
+
+        <div class="quiz-card" id="quizCard" aria-live="polite"></div>
+
+        <p class="note">XP a streak se ukládají v tvém prohlížeči. <button class="chip" id="resetBtn" style="padding:4px 12px;font-size:.85rem">Smazat postup</button></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <strong style="color:#fff">Přijímačky v kapse</strong>
+          <p>Aplikace pro přípravu na přijímačky na medicínu.</p>
+        </div>
+        <ul class="footer-links">
+          <li><a href="index.html">Úvod</a></li>
+          <li><a href="ukazka.html">Vyzkoušej</a></li>
+          <li><a href="cenik.html">Ceník</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+        </ul>
+      </div>
+      <p class="copyright">© <span id="year">2026</span> Přijímačky v kapse · školní projekt</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/quiz.js"></script>
+</body>
+</html>

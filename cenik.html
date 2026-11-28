@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ceník aplikace Přijímačky v kapse – zdarma, měsíční a roční přístup.">
+  <title>Ceník – Přijímačky v kapse</title>
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <nav class="container nav" aria-label="Hlavní navigace">
+      <a href="index.html" class="brand">
+        <img src="img/logo.svg" alt="" class="brand-logo">
+        Přijímačky <span>v kapse</span>
+      </a>
+      <button class="nav-toggle" aria-label="Otevřít menu" aria-expanded="false"><span></span></button>
+      <ul class="nav-links">
+        <li><a href="index.html">Úvod</a></li>
+        <li><a href="ukazka.html">Vyzkoušej</a></li>
+        <li><a href="cenik.html" class="active">Ceník</a></li>
+        <li><a href="kontakt.html">Kontakt</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <div class="page-head">
+      <div class="container">
+        <h1>Ceník</h1>
+        <p>Začni zdarma. Plný přístup za zlomek ceny přípravného kurzu.</p>
+      </div>
+    </div>
+
+    <section style="padding-top:30px">
+      <div class="container">
+        <div class="billing-toggle">
+          <span id="lblMonthly">Měsíčně</span>
+          <label class="switch">
+            <input type="checkbox" id="billing" checked aria-label="Přepnout mezi měsíční a roční platbou">
+            <span class="slider"></span>
+          </label>
+          <span id="lblYearly">Ročně <span class="save-badge">ušetříš až 70 %</span></span>
+        </div>
+
+        <div class="pricing">
+          <article class="plan">
+            <h3>Zdarma</h3>
+            <p class="price">0 Kč</p>
+            <p class="price-note">navždy</p>
+            <ul>
+              <li>20 otázek denně</li>
+              <li>Všechny 3 předměty</li>
+              <li>Streaky a denní cíle</li>
+              <li class="no">Vysvětlení od mediků</li>
+              <li class="no">Statistiky slabých míst</li>
+            </ul>
+            <a href="ukazka.html" class="btn btn-outline">Vyzkoušet</a>
+          </article>
+
+          <article class="plan featured">
+            <h3>Premium</h3>
+            <p class="price"><span id="premiumPrice">3 599 Kč</span> <small id="premiumPeriod">/ rok</small></p>
+            <p class="price-note" id="premiumNote">to je jen 300 Kč měsíčně</p>
+            <ul>
+              <li>Neomezeně otázek</li>
+              <li>Spaced repetition</li>
+              <li>Vysvětlení od mediků</li>
+              <li>Filtr podle fakult a okruhů</li>
+              <li>Statistiky a přehled pro rodiče</li>
+            </ul>
+            <a href="kontakt.html" class="btn btn-primary">Chci Premium</a>
+          </article>
+
+          <article class="plan">
+            <h3>Pro školy</h3>
+            <p class="price">Na dotaz</p>
+            <p class="price-note">licence pro gymnázia a kurzy</p>
+            <ul>
+              <li>Vše z Premium</li>
+              <li>Přehled celé třídy</li>
+              <li>Vlastní sady otázek</li>
+              <li>Hromadné licence</li>
+              <li>Podpora pro učitele</li>
+            </ul>
+            <a href="kontakt.html" class="btn btn-outline">Napsat nám</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- KALKULAČKA -->
+    <section>
+      <div class="container">
+        <div class="section-title">
+          <h2>Kolik zaplatíš?</h2>
+          <p>Zadej, kolik měsíců se chceš připravovat. Spočítáme, která varianta se ti vyplatí víc.</p>
+        </div>
+        <div class="form-card" style="max-width:620px;margin:0 auto">
+          <div class="field">
+            <label for="months">Délka přípravy: <span id="monthsOut">6</span> měsíců</label>
+            <input type="range" id="months" min="1" max="12" value="6">
+          </div>
+          <p id="calcResult"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SROVNÁNÍ -->
+    <section>
+      <div class="container">
+        <div class="section-title">
+          <h2>Srovnání s jinými možnostmi</h2>
+        </div>
+        <div class="table-scroll">
+          <table class="compare">
+            <thead>
+              <tr><th>Možnost</th><th>Cena</th><th>Učení každý den</th><th>Hlídá opakování</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>Přijímačky v kapse</strong></td><td>3 599 Kč / rok</td><td>✓</td><td>✓</td></tr>
+              <tr><td>Web s modelovkami</td><td>cca 1 250 Kč / měsíc</td><td>částečně</td><td>✗</td></tr>
+              <tr><td>Přípravný kurz</td><td>4 000–35 000 Kč</td><td>✗</td><td>✗</td></tr>
+              <tr><td>Tištěné modelovky</td><td>levné</td><td>✗</td><td>✗</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section>
+      <div class="container faq">
+        <div class="section-title"><h2>Časté otázky</h2></div>
+        <details>
+          <summary>Můžu předplatné kdykoli zrušit?</summary>
+          <p>Ano. Měsíční předplatné zrušíš v obchodě s aplikacemi a po konci zaplaceného období se už neobnoví.</p>
+        </details>
+        <details>
+          <summary>Na které fakulty se aplikace hodí?</summary>
+          <p>Na všeobecné a zubní lékařství v ČR a SR. Otázky lze filtrovat podle fakult a okruhů učiva.</p>
+        </details>
+        <details>
+          <summary>Kdo kontroluje otázky?</summary>
+          <p>Studenti medicíny. Kontrolují i otázky, které přidá komunita, než se dostanou do aplikace.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <strong style="color:#fff">Přijímačky v kapse</strong>
+          <p>Aplikace pro přípravu na přijímačky na medicínu.</p>
+        </div>
+        <ul class="footer-links">
+          <li><a href="index.html">Úvod</a></li>
+          <li><a href="ukazka.html">Vyzkoušej</a></li>
+          <li><a href="cenik.html">Ceník</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+        </ul>
+      </div>
+      <p class="copyright">© <span id="year">2026</span> Přijímačky v kapse · školní projekt</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/pricing.js"></script>
+</body>
+</html>

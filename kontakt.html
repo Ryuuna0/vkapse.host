@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Kontakt – Přijímačky v kapse. Napiš nám dotaz, pošli vlastní otázku nebo navrhni spolupráci.">
+  <title>Kontakt – Přijímačky v kapse</title>
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <nav class="container nav" aria-label="Hlavní navigace">
+      <a href="index.html" class="brand">
+        <img src="img/logo.svg" alt="" class="brand-logo">
+        Přijímačky <span>v kapse</span>
+      </a>
+      <button class="nav-toggle" aria-label="Otevřít menu" aria-expanded="false"><span></span></button>
+      <ul class="nav-links">
+        <li><a href="index.html">Úvod</a></li>
+        <li><a href="ukazka.html">Vyzkoušej</a></li>
+        <li><a href="cenik.html">Ceník</a></li>
+        <li><a href="kontakt.html" class="active">Kontakt</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <div class="page-head">
+      <div class="container">
+        <h1>Napiš nám</h1>
+        <p>Máš dotaz, chceš přidat vlastní otázku nebo spolupracovat? Ozvi se.</p>
+      </div>
+    </div>
+
+    <section style="padding-top:30px">
+      <div class="container form-grid">
+        <div class="form-card">
+          <form id="contactForm" novalidate>
+            <div class="field">
+              <label for="name">Jméno a příjmení *</label>
+              <input type="text" id="name" name="name" autocomplete="name">
+              <p class="error" id="nameError"></p>
+            </div>
+
+            <div class="field">
+              <label for="email">E-mail *</label>
+              <input type="email" id="email" name="email" autocomplete="email" placeholder="jmeno@example.cz">
+              <p class="error" id="emailError"></p>
+            </div>
+
+            <div class="field">
+              <label for="topic">Téma zprávy *</label>
+              <select id="topic" name="topic">
+                <option value="">– vyber –</option>
+                <option value="dotaz">Dotaz k aplikaci</option>
+                <option value="otazka">Chci přidat vlastní otázku</option>
+                <option value="chyba">Našel/našla jsem chybu v otázce</option>
+                <option value="skola">Licence pro školu</option>
+                <option value="spoluprace">Spolupráce</option>
+              </select>
+              <p class="error" id="topicError"></p>
+            </div>
+
+            <div class="field" id="facultyField" hidden>
+              <label for="faculty">Na kterou fakultu se hlásíš?</label>
+              <select id="faculty" name="faculty">
+                <option value="">– nepovinné –</option>
+                <option>1. LF UK Praha</option>
+                <option>2. LF UK Praha</option>
+                <option>3. LF UK Praha</option>
+                <option>LF UK Plzeň</option>
+                <option>LF UK Hradec Králové</option>
+                <option>LF MU Brno</option>
+                <option>LF UP Olomouc</option>
+                <option>LF OU Ostrava</option>
+                <option>Jiná</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="message">Zpráva *</label>
+              <textarea id="message" name="message" maxlength="1000"></textarea>
+              <p class="counter"><span id="charCount">0</span> / 1000 znaků (min. 20)</p>
+              <p class="error" id="messageError"></p>
+            </div>
+
+            <div class="field">
+              <label class="check"><input type="checkbox" id="consent"> Souhlasím se zpracováním osobních údajů pro účely odpovědi. *</label>
+              <p class="error" id="consentError"></p>
+            </div>
+
+            <button type="submit" class="btn btn-primary">Odeslat zprávu</button>
+
+            <div class="success" id="success" role="status"></div>
+          </form>
+        </div>
+
+        <aside>
+          <ul class="info-list">
+            <li><strong>📧 E-mail</strong>info@prijimackyvkapse.cz</li>
+            <li><strong>📍 Kde nás najdeš</strong>Ostrava</li>
+            <li><strong>⏱️ Odpovídáme</strong>do 2 pracovních dnů</li>
+            <li><strong>🩺 Kdo jsme</strong>Aplikaci vyvíjí studentka medicíny a biomedicínského inženýrství, která přijímačky sama dělala.</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <strong style="color:#fff">Přijímačky v kapse</strong>
+          <p>Aplikace pro přípravu na přijímačky na medicínu.</p>
+        </div>
+        <ul class="footer-links">
+          <li><a href="index.html">Úvod</a></li>
+          <li><a href="ukazka.html">Vyzkoušej</a></li>
+          <li><a href="cenik.html">Ceník</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+        </ul>
+      </div>
+      <p class="copyright">© <span id="year">2026</span> Přijímačky v kapse · školní projekt</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/form.js"></script>
+</body>
+</html>
